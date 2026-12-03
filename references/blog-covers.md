@@ -1,13 +1,13 @@
 # Blog covers
 
-Draft rules for sanctum.so/blog covers, written from the first three covers made with the brand system (Sanctum Wallet launch, SANC burns, Upbit and Bithumb listing, December 2026). Status: proposal, not yet in the Figma READ ME. Everything here sits under the READ ME and the Complete Style Guide; if they disagree, they win.
+Draft rules for sanctum.so/blog covers, written from the first covers made with the brand system (Sanctum Wallet launch, SANC burns, Upbit and Bithumb listing, December 2026) and Shina's revised listing cover. Status: proposal, not yet in the Figma READ ME. Everything here sits under the READ ME and the Complete Style Guide; if they disagree, they win.
 
 ## 1. Pick the expression by post type
 
 | Post | Expression | Right-hand visual |
 | --- | --- | --- |
 | Product launch or feature | Core | App phone mockup |
-| Listing or partnership | Core | Logo cards: the token or product, then each partner |
+| Listing or partnership | Core | Venue logo cards; the token icon sits with the headline (section 5) |
 | Token, supply or treasury numbers for holders | Trust | One chart or table, number-first headline |
 | Same numbers as a community moment | Fun | Stat card template |
 | Community, campaign or event | Fun | Any Sanctum Fun template |
@@ -33,7 +33,7 @@ The same file is used three ways:
 Rules that follow:
 
 - Headline at least 90 px on the 1080 grid, at most 2 lines, about 30 characters per line.
-- No sublines or small print on covers. Anything under about 40 px on the 1080 grid is unreadable on the index card, and the post title sits right under the card anyway.
+- At most one subline, at 64 px or more on the 2400 frame (about 51 on the 1080 grid), only when it adds a fact the headline lacks (for listings: the trading currencies). No other small print.
 - Keep the top and bottom 4% clear of anything important.
 - Before confirming, preview the cover at 313 × 176 next to the existing index cards.
 
@@ -44,10 +44,25 @@ Rules that follow:
 - Headline: bottom left at x 96, Instrument Sans Medium, sentence case, closing full stop, ink `#111111` on light grounds and white on blue. Example: "Introducing the Sanctum Wallet."
 - Right half (from x about 1150): the visual from section 1.
   - **Phone mockup**: approved app screens from the app Figma file (`Zs5asdZqTDtZsuRmcmqwV8`; Home `27998:174354`, Security `27998:174639`), exported at 3x, in a dark bezel with a soft shadow. Two phones max, the main one in front.
-  - **Logo cards**: white cards, 580 × 200 on the 1080 grid, radius 28, gap 40, stacked and centred vertically. Order: the Sanctum token or product first, then partners.
-  - With cards, the Sanctum lockup stays in the corner as the brand mark. A token card shows the token icon plus ticker (SANC: the mint's on-chain metadata image), not the Sanctum lockup, so there is still one primary mark.
+  - **Logo cards**: for partner and venue logos only. Listings follow section 5.
 
-## 5. Trust cover
+## 5. Listings and SANC graphics
+
+Reference: Shina's `SANC exchange listing` frame (`2515:7653`, December 2026). Measurements are on the 2400 × 1350 frame.
+
+- **Two columns, split at x 1450.** Left is what is listed and the claim. Right is where it trades. Margins are 120 on every side, so the card column ends at x 2276.
+- **The token is the subject, so it sits with the headline, not in a card.** Token icon 261 px at x 161, y 450, directly above the headline. Use the token's own icon (SANC: the mint's on-chain metadata image), never the Sanctum lockup in its place.
+- **The Sanctum lockup is the corner mark.** Top left at x 120, y 110, 439 wide, white wordmark on blue. It is the one primary mark; nothing else repeats it.
+- **Headline** (`Listing headline`): x 120, top at y 767, Instrument Sans Medium 124, line height 125, tracking −1.5%, white, 2 lines, sentence case, closing full stop. Pattern: "SANC is listed on Upbit and Bithumb."
+- **Subline** (`Trading currencies`): Regular 64, white, under the headline, ending at y 1143. It names the quote currencies: "Trade it in KRW, BTC and USDT."
+- **Venue cards** (`<Venue> listing`): white, 826 × 284, radius 43, 57 apart, at x 1450, stacked and centred on the left column's content. The logo is 484 × 131, centred, from the venue's own logo file. Only third-party marks go in cards.
+- **More venues:** 2 cards is the reference. For 3, keep the width and drop the height to about 220. For 4 or more, use a 2 × 2 grid or move to a Trust table.
+
+The same pattern covers new exchange listings, new trading pairs, SANC or INF integrations (lending markets, perps) and partner LST listings. Swap the token icon and the cards; keep the grid.
+
+Before publishing, check every market on the cover is live on the venue's own market API that day. Never show a scheduled pair as listed.
+
+## 6. Trust cover
 
 Built like the investor-deck cover (`146:7798`):
 
@@ -55,17 +70,17 @@ Built like the investor-deck cover (`146:7798`):
 - Headline leads with the number. Medium 82, black. Example: "270M SANC burned, 27% of total supply."
 - Right half: one chart or table drawn with the dataviz rules (blue data, lilac accent, gold only as a third colour), with a source and date line under it.
 
-## 6. Fun cover
+## 7. Fun cover
 
 - Start from a Sanctum Fun component and edit only its text properties. Pick by job: Forecast for launches and quotes, Stat card for one number, Outline for guides and listings, Contour for one-to-three-word titles, River for announcements.
 - SemiBold only, never Bold. Headline 4 words or fewer.
 
-## 7. Assets that need a home in the Figma file
+## 8. Assets that need a home in the Figma file
 
 - **Partner logo library**: each partner logo with its source and the date it was saved. The first batch used Upbit's logo file (Wikimedia, uploaded by Upbit) and Bithumb's BI kit (bithumbcorp.com/bithumb_logo_en.zip). Never redraw or recolour a partner logo.
 - **Token icons**: SANC and each LST, from the mint's on-chain metadata.
 - **Approved app screens**: screens must match what has shipped. Check small print too: the Security screen says "All transactions require at least 2 keys", which is only true once two-key protection is switched on.
 
-## 8. Layer names agents rely on
+## 9. Layer names agents rely on
 
-Agents swap text by layer name. Name text layers `Headline`, `Subline`, `Label`, `Stat`, never after their sample text (some Fun templates currently use "Quote" or "DATs, ETFs, & Sanctum"), and keep the names stable across templates.
+Agents swap text by layer name. Name layers by role, as the listing frame does (`Listing headline`, `Trading currencies`, `SANC · token icon`, `Upbit listing`), never after their sample text (some Fun templates currently use "Quote" or "DATs, ETFs, & Sanctum"), and keep the names stable across templates.
