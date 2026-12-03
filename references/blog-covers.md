@@ -79,7 +79,7 @@ Built like the investor-deck cover (`146:7798`):
 
 - **Partner logo library**: each partner logo with its source and the date it was saved. The first batch used Upbit's logo file (Wikimedia, uploaded by Upbit) and Bithumb's BI kit (bithumbcorp.com/bithumb_logo_en.zip). Never redraw or recolour a partner logo.
 - **Token icons**: SANC and each LST, from the mint's on-chain metadata.
-- **Approved app screens**: screens must match what has shipped. Check small print too: the Security screen says "All transactions require at least 2 keys", which is only true once two-key protection is switched on.
+- **Approved app screens**: screens must match what has shipped, small print included (the Security screen's "All transactions require at least 2 keys" is accurate: every account is 2-of-3).
 
 ## 9. Layer names agents rely on
 
