@@ -40,7 +40,7 @@ Rules that follow:
 ## 4. Core cover
 
 - Background: one of sky gradient (`2325:9243` with the lockup removed), solid sky `#6DC4FE`, or solid blue `#006BFF`.
-- Logo: lockup top left at x 96, y 88, 340 wide on the 1080 grid. Full colour on light grounds, mono white on blue.
+- Logo: lockup top left at x 96, y 88, 340 wide on the 1080 grid. Match the variant to the ground: Full colour, Background=Light (`257:7028`) on white and the sky gradient; Full colour, Background=Dark (`257:7039`: white cloud face in a sky-blue cloud frame, white wordmark) on Sanctum blue `#006BFF`; Mono white (`257:7059`) only on solid sky, where a sky frame would disappear.
 - Headline: bottom left at x 96, Instrument Sans Medium, sentence case, closing full stop, ink `#111111` on light grounds and white on blue. Example: "Introducing the Sanctum Wallet."
 - Right half (from x about 1150): the visual from section 1.
   - **Phone mockup**: approved app screens from the app Figma file (`Zs5asdZqTDtZsuRmcmqwV8`; Home `27998:174354`, Security `27998:174639`), exported at 3x, in a dark bezel with a soft shadow. Two phones max, the main one in front.
@@ -52,7 +52,7 @@ Reference: Shina's `SANC exchange listing` frame (`2515:7653`, December 2026). M
 
 - **Two columns, split at x 1450.** Left is what is listed and the claim. Right is where it trades. Margins are 120 on every side, so the card column ends at x 2276.
 - **The token is the subject, so it sits with the headline, not in a card.** Token icon 261 px at x 161, y 450, directly above the headline. Use the token's own icon (SANC: the mint's on-chain metadata image), never the Sanctum lockup in its place.
-- **The Sanctum lockup is the corner mark.** Top left at x 120, y 110, 439 wide, white wordmark on blue. It is the one primary mark; nothing else repeats it.
+- **The Sanctum lockup is the corner mark.** Top left at x 120, y 110, 439 wide, the Full colour, Background=Dark variant (white cloud face in a sky-blue frame, white wordmark). It is the one primary mark; nothing else repeats it.
 - **Headline** (`Listing headline`): x 120, top at y 767, Instrument Sans Medium 124, line height 125, tracking −1.5%, white, 2 lines, sentence case, closing full stop. Pattern: "SANC is listed on Upbit and Bithumb."
 - **Subline** (`Trading currencies`): Regular 64, white, under the headline, ending at y 1143. It names the quote currencies: "Trade it in KRW, BTC and USDT."
 - **Venue cards** (`<Venue> listing`): white, 826 × 284, radius 43, 57 apart, at x 1450, stacked and centred on the left column's content. The logo is 484 × 131, centred, from the venue's own logo file. Only third-party marks go in cards.
